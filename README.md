@@ -8,6 +8,12 @@
 
 The host creates the model, applies its request and security checks, restores state, dispatches the action, and renders the result. Atom Framework adapts its existing Page lifecycle to this runtime. The Yii3 catalogue uses it with session-backed state.
 
+## Install
+
+```bash
+composer require atom-fm/page:^1.0
+```
+
 ## Test in isolation
 
 The runtime requires only PHP. PHPUnit is a development dependency. From this directory run:
